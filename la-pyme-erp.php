@@ -133,7 +133,7 @@ function lapyme_wc_render_page() {
 				<li><?php esc_html_e( 'Pedidos y reembolsos: productos, importes, impuestos, envío, estado, pago y nota del cliente.', 'la-pyme-erp' ); ?></li>
 				<li><?php esc_html_e( 'Clientes de esos pedidos: nombre, email, teléfono, domicilio y documento.', 'la-pyme-erp' ); ?></li>
 				<li><?php esc_html_e( 'Tienda: nombre, estados de pedido, webhooks e informe de estado del sistema de WooCommerce.', 'la-pyme-erp' ); ?></li>
-				<li><?php esc_html_e( 'Para dar soporte, el equipo de La Pyme puede consultar otros datos de la API de WooCommerce, como ajustes y medios de pago. Las contraseñas y claves se ocultan.', 'la-pyme-erp' ); ?></li>
+				<li><?php esc_html_e( 'Para dar soporte, el equipo de La Pyme puede consultar otros datos de la API de WooCommerce, como ajustes y medios de pago.', 'la-pyme-erp' ); ?></li>
 			</ul>
 
 			<h2><?php esc_html_e( 'Qué cambia en tu tienda', 'la-pyme-erp' ); ?></h2>
