@@ -34,9 +34,10 @@ Este plugin te conecta con La Pyme (https://www.lapyme.com.ar), un servicio exte
 Lee estos datos:
 
 * Productos y variaciones (nombre, descripción, categorías, atributos, imágenes, SKU, precios y stock), para vincularlos o importarlos.
-* Pedidos y reembolsos (productos, importes, impuestos, envío, estado y pago), para registrar las ventas y las devoluciones.
+* Pedidos y reembolsos (productos, importes, impuestos, envío, estado, pago y nota del cliente), para registrar las ventas y las devoluciones.
 * Clientes de esos pedidos (nombre, email, teléfono, domicilio y documento), para registrar a quién le vendiste.
 * El nombre de la tienda, los estados de pedido, los webhooks y el informe de estado del sistema de WooCommerce, para verificar la conexión y configurar la sincronización. El informe incluye datos técnicos de tu sitio, como versiones y plugins. La Pyme solo guarda de ahí el nombre de la tienda.
+* Otros datos disponibles en la API REST de WooCommerce, como ajustes y medios de pago, que el equipo de La Pyme puede consultar para dar soporte y diagnosticar problemas. Las contraseñas y claves se ocultan.
 
 Cambia estos datos en tu tienda:
 

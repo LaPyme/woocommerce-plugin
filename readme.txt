@@ -42,9 +42,10 @@ This plugin connects you to La Pyme (https://www.lapyme.com.ar), an external ser
 It reads:
 
 * Products and variations (name, description, categories, attributes, images, SKU, prices and stock), to link or import them.
-* Orders and refunds (items, amounts, taxes, shipping, status and payment), to record sales and returns.
+* Orders and refunds (items, amounts, taxes, shipping, status, payment and customer note), to record sales and returns.
 * The customers of those orders (name, email, phone, address and ID number), to record who you sold to.
 * The store name, order statuses, webhooks and WooCommerce system status report, to check the connection and set up the sync. The system status report includes technical details of your site, such as versions and plugins. La Pyme saves only the store name from it.
+* Other data available through the WooCommerce REST API, such as settings and payment methods, which the La Pyme team can look up to give support and diagnose problems. Passwords and keys are hidden.
 
 It changes:
 
