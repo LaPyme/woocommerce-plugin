@@ -98,8 +98,9 @@ function lapyme_wc_connection_problems() {
 		$problems[] = __( 'Tu tienda no usa https://. Activá el certificado SSL en tu hosting y cambiá la dirección del sitio en Ajustes > Generales.', 'la-pyme-erp' );
 	}
 
-	if ( ! get_option( 'permalink_structure' ) ) {
-		$problems[] = __( 'Tu tienda usa enlaces permanentes simples, y La Pyme no puede acceder a la API de WooCommerce con ellos. Elegí otra estructura en Ajustes > Enlaces permanentes.', 'la-pyme-erp' );
+	$permalinks = get_option( 'permalink_structure' );
+	if ( ! $permalinks || false !== strpos( $permalinks, 'index.php' ) ) {
+		$problems[] = __( 'Tu tienda usa enlaces permanentes simples o con index.php, y La Pyme no puede acceder a la API de WooCommerce con ellos. Elegí otra estructura en Ajustes > Enlaces permanentes.', 'la-pyme-erp' );
 	}
 
 	return $problems;
@@ -128,14 +129,15 @@ function lapyme_wc_render_page() {
 
 			<h2><?php esc_html_e( 'Qué lee de tu tienda', 'la-pyme-erp' ); ?></h2>
 			<ul class="ul-disc">
-				<li><?php esc_html_e( 'Productos y variaciones: nombre, descripción, categorías, imágenes, SKU, precios y stock.', 'la-pyme-erp' ); ?></li>
+				<li><?php esc_html_e( 'Productos y variaciones: nombre, descripción, categorías, atributos, imágenes, SKU, precios y stock.', 'la-pyme-erp' ); ?></li>
 				<li><?php esc_html_e( 'Pedidos y reembolsos: productos, importes, impuestos, envío, estado y pago.', 'la-pyme-erp' ); ?></li>
 				<li><?php esc_html_e( 'Clientes de esos pedidos: nombre, email, teléfono, domicilio y documento.', 'la-pyme-erp' ); ?></li>
+				<li><?php esc_html_e( 'Tienda: nombre, estados de pedido, webhooks e informe de estado del sistema de WooCommerce.', 'la-pyme-erp' ); ?></li>
 			</ul>
 
 			<h2><?php esc_html_e( 'Qué cambia en tu tienda', 'la-pyme-erp' ); ?></h2>
 			<ul class="ul-disc">
-				<li><?php esc_html_e( 'Stock y precios de tus productos, solo si activás esa sincronización en La Pyme.', 'la-pyme-erp' ); ?></li>
+				<li><?php esc_html_e( 'Stock y precios de tus productos, solo si activás esa sincronización en La Pyme. Al publicar stock, también activa la gestión de inventario de esos productos.', 'la-pyme-erp' ); ?></li>
 				<li><?php esc_html_e( 'Webhooks: crea los avisos automáticos que le informan a La Pyme los cambios en pedidos y productos.', 'la-pyme-erp' ); ?></li>
 			</ul>
 

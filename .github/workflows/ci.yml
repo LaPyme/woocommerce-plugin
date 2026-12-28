@@ -28,6 +28,8 @@ jobs:
         uses: WordPress/plugin-check-action@10857da14b6c2246d15402b3e69f777edcf8c12e # v1.1.9
         with:
           build-dir: build/la-pyme-erp
+          # No pull request comment: the job log and annotations are enough.
+          repo-token: ''
 
       # Plugin Check leaves WordPress running with the built plugin and WooCommerce active.
       - name: Smoke test

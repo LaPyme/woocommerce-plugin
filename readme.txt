@@ -41,13 +41,14 @@ This plugin connects you to La Pyme (https://www.lapyme.com.ar), an external ser
 
 It reads:
 
-* Products and variations (name, description, categories, images, SKU, prices and stock), to link or import them.
+* Products and variations (name, description, categories, attributes, images, SKU, prices and stock), to link or import them.
 * Orders and refunds (items, amounts, taxes, shipping, status and payment), to record sales and returns.
 * The customers of those orders (name, email, phone, address and ID number), to record who you sold to.
+* The store name, order statuses, webhooks and WooCommerce system status report, to check the connection and set up the sync. The system status report includes technical details of your site, such as versions and plugins. La Pyme saves only the store name from it.
 
 It changes:
 
-* The stock and prices of your products, only if you turn on that sync in La Pyme.
+* The stock and prices of your products, only if you turn on that sync in La Pyme. Publishing stock also turns on stock management for those products.
 * Webhooks, so WooCommerce tells La Pyme when an order or a product changes.
 
 To end the access, disconnect the account in La Pyme and delete the key in WooCommerce > Settings > Advanced > REST API.
@@ -63,7 +64,7 @@ To end the access, disconnect the account in La Pyme and delete the key in WooCo
 4. Sign in to La Pyme, or create an account, and confirm the store and the company.
 5. Approve access in WooCommerce.
 
-Your store must use `https://` and a permalink structure other than Plain.
+Your store must use `https://` and a permalink structure other than Plain, without `index.php`.
 
 == Frequently Asked Questions ==
 

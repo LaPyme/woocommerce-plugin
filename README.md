@@ -47,11 +47,15 @@ wp --skip-plugins=woocommerce eval-file tests/smoke.php
 
 ## Submit the first version
 
+Submit it after `/auth/woocommerce-connect` is deployed in La Pyme: the reviewers
+press the button.
+
 Download `la-pyme-erp.zip` from the latest CI run on `main` and upload it at
 [wordpress.org/plugins/developers/add](https://wordpress.org/plugins/developers/add/)
 with the `lapyme` account. After approval, save the WordPress.org username and
 SVN password as the repository secrets `SVN_USERNAME` and `SVN_PASSWORD`
-(**Settings > Secrets and variables > Actions**).
+(**Settings > Secrets and variables > Actions**). Then create the `1.0.0` release
+(step 3 below): WordPress.org does not publish the zip you uploaded.
 
 ## Publish a version
 

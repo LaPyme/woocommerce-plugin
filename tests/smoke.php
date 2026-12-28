@@ -73,9 +73,11 @@ $lapyme_page = lapyme_test_output( 'lapyme_wc_render_page' );
 lapyme_test( 'a store without https sees the reason and no button', false !== strpos( $lapyme_page, 'no usa https://' ) && false === strpos( $lapyme_page, 'button-primary' ) && false === strpos( $lapyme_page, 'El botón' ) );
 
 lapyme_test_option( 'home', 'https://tienda.example' );
-lapyme_test_option( 'permalink_structure', '' );
-$lapyme_page = lapyme_test_output( 'lapyme_wc_render_page' );
-lapyme_test( 'plain permalinks show the reason and no button', false !== strpos( $lapyme_page, 'enlaces permanentes simples' ) && false === strpos( $lapyme_page, 'button-primary' ) && false === strpos( $lapyme_page, 'El botón' ) );
+foreach ( array( '', '/index.php/%postname%/' ) as $lapyme_structure ) {
+	lapyme_test_option( 'permalink_structure', $lapyme_structure );
+	$lapyme_page = lapyme_test_output( 'lapyme_wc_render_page' );
+	lapyme_test( "permalinks '$lapyme_structure' show the reason and no button", false !== strpos( $lapyme_page, 'enlaces permanentes simples' ) && false === strpos( $lapyme_page, 'button-primary' ) );
+}
 
 foreach ( array(
 	'administrator' => true,

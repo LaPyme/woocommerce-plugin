@@ -33,13 +33,14 @@ Este plugin te conecta con La Pyme (https://www.lapyme.com.ar), un servicio exte
 
 Lee estos datos:
 
-* Productos y variaciones (nombre, descripción, categorías, imágenes, SKU, precios y stock), para vincularlos o importarlos.
+* Productos y variaciones (nombre, descripción, categorías, atributos, imágenes, SKU, precios y stock), para vincularlos o importarlos.
 * Pedidos y reembolsos (productos, importes, impuestos, envío, estado y pago), para registrar las ventas y las devoluciones.
 * Clientes de esos pedidos (nombre, email, teléfono, domicilio y documento), para registrar a quién le vendiste.
+* El nombre de la tienda, los estados de pedido, los webhooks y el informe de estado del sistema de WooCommerce, para verificar la conexión y configurar la sincronización. El informe incluye datos técnicos de tu sitio, como versiones y plugins. La Pyme solo guarda de ahí el nombre de la tienda.
 
 Cambia estos datos en tu tienda:
 
-* Stock y precios de tus productos, solo si activás esa sincronización en La Pyme.
+* Stock y precios de tus productos, solo si activás esa sincronización en La Pyme. Al publicar stock, también activa la gestión de inventario de esos productos.
 * Webhooks, para que WooCommerce le avise a La Pyme cuando cambia un pedido o un producto.
 
 Para cortar el acceso, desvinculá la cuenta en La Pyme y eliminá la clave en WooCommerce > Ajustes > Avanzado > REST API.
@@ -55,7 +56,7 @@ Para cortar el acceso, desvinculá la cuenta en La Pyme y eliminá la clave en W
 4. Ingresá a tu cuenta de La Pyme, o creala, y confirmá la tienda y la empresa.
 5. Aprobá el acceso en WooCommerce.
 
-Tu tienda tiene que usar `https://` y enlaces permanentes que no sean los simples.
+Tu tienda tiene que usar `https://` y enlaces permanentes que no sean los simples ni incluyan `index.php`.
 
 == Frequently Asked Questions ==
 
