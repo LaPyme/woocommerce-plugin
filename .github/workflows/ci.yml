@@ -31,11 +31,14 @@ jobs:
           # No pull request comment: the job log and annotations are enough.
           repo-token: ''
 
-      # Plugin Check leaves WordPress running with the built plugin and WooCommerce active.
+      # Plugin Check leaves WordPress running with the built plugin and WooCommerce. Its own
+      # activation of the plugin does nothing: the first WP-CLI command after WooCommerce is
+      # activated stops early without an error.
       # WooCommerce alone needs more than PHP's default 128 MB on the command line.
       - name: Smoke test
         run: |
           wp='php -d memory_limit=512M /usr/local/bin/wp'
+          wp-env run cli -- $wp plugin activate la-pyme-erp
           wp-env run cli -- $wp eval-file - < tests/smoke.php
           wp-env run cli -- $wp --skip-plugins=woocommerce eval-file - < tests/smoke.php
 
