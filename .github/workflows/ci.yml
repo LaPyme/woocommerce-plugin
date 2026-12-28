@@ -32,10 +32,12 @@ jobs:
           repo-token: ''
 
       # Plugin Check leaves WordPress running with the built plugin and WooCommerce active.
+      # WooCommerce alone needs more than PHP's default 128 MB on the command line.
       - name: Smoke test
         run: |
-          wp-env run cli wp eval-file - < tests/smoke.php
-          wp-env run cli wp --skip-plugins=woocommerce eval-file - < tests/smoke.php
+          wp='php -d memory_limit=512M /usr/local/bin/wp'
+          wp-env run cli -- $wp eval-file - < tests/smoke.php
+          wp-env run cli -- $wp --skip-plugins=woocommerce eval-file - < tests/smoke.php
 
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
