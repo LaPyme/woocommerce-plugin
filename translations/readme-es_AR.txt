@@ -1,16 +1,16 @@
 === La Pyme ERP ===
 
-Conectá tu tienda WooCommerce con La Pyme: registrá tus pedidos como ventas y publicá stock y precios desde un solo lugar.
+Conectá tu tienda WooCommerce con La Pyme, el ERP para pymes argentinas: los pedidos entran como ventas y manejás stock y precios desde un solo lugar.
 
 == Description ==
 
-La Pyme es un sistema de gestión para pymes argentinas. Este plugin agrega la página **La Pyme** al menú de WooCommerce, con un botón para conectar tu tienda sin copiar ni pegar claves de API.
+La Pyme es un sistema de gestión (ERP) para pymes argentinas. Este plugin agrega la página **La Pyme** al menú de WooCommerce, con un botón para conectar tu tienda sin copiar ni pegar claves de API. La interfaz del plugin y La Pyme están en español.
 
 Con la tienda conectada podés:
 
 * Registrar los pedidos de WooCommerce como ventas en La Pyme.
 * Publicar en tu tienda el stock de los depósitos que elijas.
-* Publicar los precios de la lista que elijas.
+* Publicar en tu tienda los precios de la lista que elijas.
 * Importar tus productos y variaciones a La Pyme.
 
 = Necesitás una cuenta de La Pyme =
@@ -21,13 +21,13 @@ El plugin es gratis. La Pyme es un servicio pago y necesitás una cuenta para us
 
 El plugin solo abre la página de conexión de La Pyme. Después, los pedidos, el stock y los precios se sincronizan entre La Pyme y la API REST de WooCommerce. El plugin no guarda claves de API ni otros datos en tu sitio.
 
-== External services ==
+== Servicios externos ==
 
 Este plugin te conecta con La Pyme (https://www.lapyme.com.ar), un servicio externo de LaPyme, LLC.
 
-**Antes de tocar el botón**, el plugin no envía datos a La Pyme ni carga archivos de servidores externos.
+**Antes de que toques el botón**, el plugin no envía datos a La Pyme ni carga archivos de servidores externos.
 
-**Al tocar "Conectar con La Pyme"**, tu navegador abre app.lapyme.com.ar con la dirección (URL) de tu tienda, para saber qué tienda querés conectar.
+**Cuando tocás "Conectar con La Pyme"**, tu navegador abre app.lapyme.com.ar con la dirección (URL) de tu tienda, para que La Pyme sepa qué tienda querés conectar.
 
 **Después de que confirmás la conexión y aprobás el acceso en WooCommerce**, La Pyme usa la API REST de WooCommerce.
 
@@ -35,13 +35,13 @@ Lee estos datos:
 
 * Productos y variaciones (nombre, descripción, categorías, atributos, imágenes, SKU, precios y stock), para vincularlos o importarlos.
 * Pedidos y reembolsos (productos, importes, impuestos, envío, estado, pago y nota del cliente), para registrar las ventas y las devoluciones.
-* Clientes de esos pedidos (nombre, email, teléfono, domicilio y documento), para registrar a quién le vendiste.
+* Los clientes de esos pedidos (nombre, correo electrónico, teléfono, domicilio y documento), para registrar a quién le vendiste.
 * El nombre de la tienda, los estados de pedido, los webhooks y el informe de estado del sistema de WooCommerce, para verificar la conexión y configurar la sincronización. El informe incluye datos técnicos de tu sitio, como versiones y plugins. La Pyme solo guarda de ahí el nombre de la tienda.
 * Otros datos disponibles en la API REST de WooCommerce, como ajustes y medios de pago, que el equipo de La Pyme puede consultar para dar soporte y diagnosticar problemas.
 
-Cambia estos datos en tu tienda:
+Cambia estos datos:
 
-* Stock y precios de tus productos, solo si activás esa sincronización en La Pyme. Al publicar stock, también activa la gestión de inventario de esos productos.
+* El stock y los precios de tus productos, solo si activás esa sincronización en La Pyme. Publicar stock también activa la gestión de stock de esos productos.
 * Webhooks, para que WooCommerce le avise a La Pyme cuando cambia un pedido o un producto.
 
 Para cortar el acceso, desvinculá la cuenta en La Pyme y eliminá la clave en WooCommerce > Ajustes > Avanzado > REST API.
@@ -54,10 +54,10 @@ Para cortar el acceso, desvinculá la cuenta en La Pyme y eliminá la clave en W
 1. En WordPress, andá a **Plugins > Agregar plugin** y buscá "La Pyme ERP".
 2. Instalá y activá el plugin. WooCommerce tiene que estar activo.
 3. Andá a **WooCommerce > La Pyme** y tocá **Conectar con La Pyme**.
-4. Ingresá a tu cuenta de La Pyme, o creala, y confirmá la tienda y la empresa.
+4. Ingresá a La Pyme, o creá una cuenta, y confirmá la tienda y la empresa.
 5. Aprobá el acceso en WooCommerce.
 
-Tu tienda tiene que usar `https://` y enlaces permanentes que no sean los simples ni incluyan `index.php`.
+Tu tienda tiene que usar `https://` y una estructura de enlaces permanentes que no sea la simple ni incluya `index.php`.
 
 == Frequently Asked Questions ==
 
@@ -75,7 +75,7 @@ La conexión sigue funcionando, porque no depende del plugin. Para cortarla, des
 
 = ¿Dónde pido ayuda? =
 
-En el [Centro de Ayuda](https://docs.lapyme.com.ar) o por email a hola@lapyme.com.ar.
+En el [Centro de Ayuda](https://docs.lapyme.com.ar) (en español) o por correo electrónico a hola@lapyme.com.ar.
 
 == Screenshots ==
 
